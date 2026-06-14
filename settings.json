@@ -1,0 +1,19 @@
+{
+  "audio_folder": "sounds",
+  "camera_index": 0,
+  "default_chord": "E",
+  "detection_confidence": 0.6,
+  "frame_height": 720,
+  "frame_width": 1280,
+  "mirror": true,
+  "note_cooldown_sec": 0.08,
+  "pinch_cooldown_sec": 0.18,
+  "pinch_threshold_px": 42,
+  "smoothing_factor": 0.35,
+  "string_flash_sec": 0.24,
+  "swipe_cooldown_sec": 0.32,
+  "swipe_threshold_px_per_sec": 1400,
+  "touch_threshold_px": 38,
+  "tracking_confidence": 0.6,
+  "volume": 0.75
+}
